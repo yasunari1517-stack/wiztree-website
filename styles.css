@@ -709,3 +709,9 @@ body{letter-spacing:.015em;background:#fff}
 .b2b-benefits-form{font-size:13px;font-weight:750;color:#eff6e7;text-decoration:underline;text-underline-offset:5px}
 @media(max-width:850px){.b2b-benefits-header{grid-template-columns:1fr;gap:14px}.b2b-benefits-grid{grid-template-columns:1fr 1fr}.b2b-benefits-bottom{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.b2b-benefits-section{padding-block:60px}.b2b-benefits-grid,.b2b-benefits-bottom{grid-template-columns:1fr}.b2b-benefits-grid{gap:10px}.b2b-benefits-grid article{padding:22px}.b2b-benefits-photo img{min-height:0;aspect-ratio:16/9}.b2b-benefits-action{padding:28px 23px 34px}.b2b-benefits-links .btn{width:100%;justify-content:center}}
+
+/* Inquiry form guidance for residential and commercial clients */
+.inquiry-form-guide{background:#eef5ed;border-left:3px solid #5e946b;padding:12px 15px;margin:0 0 24px;color:#486451;font-size:13px;line-height:1.9}
+.inquiry-page .inquiry-field select{min-height:51px}
+.inquiry-page .inquiry-field textarea{min-height:170px}
+@media(max-width:600px){.inquiry-form-guide{padding:12px 13px;font-size:12px}.inquiry-page .inquiry-field{margin-bottom:19px}}
