@@ -667,3 +667,21 @@ body{letter-spacing:.015em;background:#fff}
 .machida-property-grid h3{color:#294b36;font-size:19px;margin:0 0 10px}
 .machida-property-grid p{font-size:14px;color:#66766b;line-height:2;margin:0}
 @media(max-width:700px){.machida-property-grid{grid-template-columns:1fr;gap:12px}.machida-property-grid>div{padding:23px 21px}}
+
+/* Prominent internal page discovery: homepage */
+.discovery-section{background:#f2f5ef;padding-top:73px;padding-bottom:75px}
+.discovery-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:27px}
+.discovery-heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.07em;color:#234434;margin:0}
+.discovery-heading .eyebrow{color:#568163;margin-bottom:13px}
+.discovery-heading>p{font-size:14px;line-height:1.9;color:#63766a;max-width:410px;margin:0 0 8px}
+.discovery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.discovery-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #d5e2d4;border-top:3px solid #7a9f80;padding:27px 30px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.discovery-card:nth-child(3){border-top-color:#beae83}
+.discovery-card .discovery-category{font:italic 11px Georgia,serif;letter-spacing:.13em;color:#8a825e;margin-bottom:14px}
+.discovery-card h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(19px,2vw,24px);line-height:1.5;letter-spacing:.03em;color:#254534;margin:0 0 12px}
+.discovery-card p{font-size:13px;line-height:1.9;color:#6b786d;margin:0 0 23px;flex:1}
+.discovery-arrow{display:block;align-self:flex-start;color:#376b48;border-bottom:1px solid #98b49f;padding-bottom:4px;font-weight:750;font-size:12px}
+.discovery-card:hover{border-color:#a6c1a6;transform:translateY(-3px);box-shadow:0 14px 24px rgba(34,65,44,.08)}
+@media(max-width:800px){.discovery-heading{display:block}.discovery-heading>p{max-width:none;margin-top:15px}}
+@media(max-width:620px){.discovery-section{padding-top:53px;padding-bottom:54px}.discovery-grid{grid-template-columns:1fr;gap:11px}.discovery-card{padding:23px 22px}.discovery-card p{margin-bottom:15px}}
+@media(prefers-reduced-motion:reduce){.discovery-card{transition:none}.discovery-card:hover{transform:none}}
