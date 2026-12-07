@@ -715,3 +715,16 @@ body{letter-spacing:.015em;background:#fff}
 .inquiry-page .inquiry-field select{min-height:51px}
 .inquiry-page .inquiry-field textarea{min-height:170px}
 @media(max-width:600px){.inquiry-form-guide{padding:12px 13px;font-size:12px}.inquiry-page .inquiry-field{margin-bottom:19px}}
+
+/* Contact form: handle delivery-provider outages without losing entered details */
+.inquiry-send-status{margin-top:18px;padding:13px 16px;border:1px solid #bed6c7;background:#f1f8f3;color:#26583d;font-size:13px;line-height:1.9}
+.inquiry-send-error{border-color:#ebceb3;background:#fff8ef;color:#68462f}
+.inquiry-fallback{margin-top:15px;padding:24px;border:1px solid #e5c8ad;border-left:4px solid #b77d45;background:#fffaf3}
+.inquiry-fallback h2{font-size:19px!important;margin:0 0 12px!important;line-height:1.55!important;color:#5d3e2a}
+.inquiry-fallback p{font-size:13px;line-height:1.9;color:#5a5148;margin:0 0 17px}
+.inquiry-fallback-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.inquiry-fallback-actions button{border:1px solid #285c3f;background:#1b583c;color:#fff;border-radius:5px;font:inherit;font-size:13px;font-weight:700;padding:13px 17px;cursor:pointer}
+.inquiry-fallback-actions .inquiry-fallback-copy{background:#fff;color:#22573d}
+.inquiry-fallback-help a{text-decoration:underline;color:#1b6447}
+.inquiry-submit:disabled{opacity:.65;cursor:wait}
+@media(max-width:600px){.inquiry-fallback{padding:18px}.inquiry-fallback-actions{display:grid;grid-template-columns:1fr}.inquiry-fallback-actions button{width:100%}}
