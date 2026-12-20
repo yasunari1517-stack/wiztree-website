@@ -785,3 +785,20 @@ body{letter-spacing:.015em;background:#fff}
 .machida-tree-intent .local-search-intent-grid article{border-top-color:#c3ae85}
 @media(max-width:850px){.local-search-intent-grid{grid-template-columns:1fr 1fr}.local-search-intent-cta{flex-direction:column;align-items:stretch}.local-search-intent-cta a{text-align:center}}
 @media(max-width:620px){.local-search-intent{padding-block:57px}.local-search-intent-grid{grid-template-columns:1fr;gap:11px}.local-search-intent-grid article{padding:23px 21px}.local-search-intent-cta{padding:22px 19px}}
+
+/* Navigation for first-time visitors arriving from local discovery */
+.local-visitor-guide{background:#eef3ed;padding-block:70px}
+.local-visitor-heading{max-width:870px;margin-bottom:25px}
+.local-visitor-heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#234735;line-height:1.5}
+.local-visitor-heading>p:last-child{font-size:14px;line-height:1.95;color:#65786a}
+.local-visitor-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.local-visitor-links>a{background:#fff;border:1px solid #d8e5d8;padding:25px 23px;display:flex;flex-direction:column;gap:13px;min-width:0;text-decoration:none;color:#224d36}
+.local-visitor-links>a:hover{border-color:#81b590;box-shadow:0 8px 22px rgba(30,70,40,.08)}
+.local-visitor-links span{font:italic 11px Georgia,serif;letter-spacing:.11em;color:#9b8a6e}
+.local-visitor-links strong{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:19px;line-height:1.6}
+.local-visitor-links small{font-size:13px;line-height:1.85;color:#66796c;flex:1}
+.local-visitor-links em{font-size:12px;color:#267046;font-weight:750;font-style:normal}
+.local-visitor-footnote{font-size:12px;line-height:1.9;color:#6b7d70;margin:20px 0 0}
+.local-visitor-footnote a{color:#246744;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.local-visitor-links{grid-template-columns:1fr}.local-visitor-links>a{gap:9px}}
+@media(max-width:600px){.local-visitor-guide{padding-block:54px}.local-visitor-links>a{padding:21px}}
