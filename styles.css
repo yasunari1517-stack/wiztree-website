@@ -728,3 +728,20 @@ body{letter-spacing:.015em;background:#fff}
 .inquiry-fallback-help a{text-decoration:underline;color:#1b6447}
 .inquiry-submit:disabled{opacity:.65;cursor:wait}
 @media(max-width:600px){.inquiry-fallback{padding:18px}.inquiry-fallback-actions{display:grid;grid-template-columns:1fr}.inquiry-fallback-actions button{width:100%}}
+
+/* Corporate inquiry preparation section */
+.corporate-quote-guide{background:#f1f4ee;padding-block:82px}
+.corporate-quote-intro{max-width:820px}
+.corporate-quote-intro h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;line-height:1.5;color:#254637}
+.corporate-quote-intro>p:last-child{font-size:15px;line-height:2;color:#66776c;margin:0 0 33px}
+.corporate-quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.corporate-quote-grid article{background:#fff;border:1px solid #dce5dc;padding:29px 25px;min-width:0}
+.corporate-quote-grid article>span{font:italic 11px Georgia,serif;letter-spacing:.13em;color:#978564}
+.corporate-quote-grid h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#284b39;font-size:20px;margin:17px 0 9px}
+.corporate-quote-grid p{font-size:13px;line-height:2;color:#68796d;margin:0}
+.corporate-quote-action{background:#204b37;color:#fff;margin-top:18px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.corporate-quote-action strong{font-size:16px}
+.corporate-quote-action p{font-size:13px;color:#e1ece2;margin:7px 0 0}
+.corporate-quote-action .btn{min-width:0;white-space:nowrap}
+@media(max-width:760px){.corporate-quote-grid{grid-template-columns:1fr}.corporate-quote-action{align-items:stretch;flex-direction:column}.corporate-quote-action .btn{justify-content:center}}
+@media(max-width:600px){.corporate-quote-guide{padding-block:55px}.corporate-quote-grid article{padding:23px 21px}.corporate-quote-action{padding:24px 21px}}
