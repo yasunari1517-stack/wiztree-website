@@ -765,3 +765,23 @@ body{letter-spacing:.015em;background:#fff}
 .works-seo-areas a{font-size:13px;font-weight:750;color:#285c40;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:760px){.works-seo-guide-grid{grid-template-columns:1fr}.works-seo-areas{flex-direction:column}.works-seo-guide-grid>a{gap:12px}}
 @media(max-width:600px){.works-seo-guide{padding-block:54px}.works-seo-guide-grid>a{padding:21px}}
+
+/* Unique regional SEO service scenarios */
+.local-search-intent{background:#f6f7f2;padding-block:80px}
+.local-search-intent-heading{max-width:860px;margin-bottom:28px}
+.local-search-intent-heading .eyebrow{color:#607e68}
+.local-search-intent-heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#214534;line-height:1.55;letter-spacing:.045em}
+.local-search-intent-heading>p:last-child{font-size:14px;color:#68776d;line-height:2}
+.local-search-intent-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.local-search-intent-grid article{background:#fff;border:1px solid #dbe4da;border-top:3px solid #9fbba1;padding:28px 25px;display:flex;flex-direction:column;min-width:0}
+.local-search-intent-grid article>span{font:italic 11px Georgia,serif;letter-spacing:.1em;color:#8a8068}
+.local-search-intent-grid h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#284a38;font-size:19px;line-height:1.65;margin:16px 0 11px}
+.local-search-intent-grid p{font-size:13px;line-height:2;color:#69776e;margin:0 0 20px;flex:1}
+.local-search-intent-grid a{align-self:flex-start;font-size:12px;font-weight:700;color:#276744;border-bottom:1px solid #8bb89b;padding-bottom:5px}
+.local-search-intent-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:24px;background:#234a38;color:#fff;padding:25px 28px}
+.local-search-intent-cta p{font-size:13px;line-height:1.9;color:#e6eee7;margin:0}
+.local-search-intent-cta a{flex-shrink:0;background:#fff;color:#24553b;padding:13px 18px;font-weight:750;font-size:13px}
+.machida-tree-intent{background:#f5f3ee}
+.machida-tree-intent .local-search-intent-grid article{border-top-color:#c3ae85}
+@media(max-width:850px){.local-search-intent-grid{grid-template-columns:1fr 1fr}.local-search-intent-cta{flex-direction:column;align-items:stretch}.local-search-intent-cta a{text-align:center}}
+@media(max-width:620px){.local-search-intent{padding-block:57px}.local-search-intent-grid{grid-template-columns:1fr;gap:11px}.local-search-intent-grid article{padding:23px 21px}.local-search-intent-cta{padding:22px 19px}}
