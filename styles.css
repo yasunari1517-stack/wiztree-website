@@ -745,3 +745,23 @@ body{letter-spacing:.015em;background:#fff}
 .corporate-quote-action .btn{min-width:0;white-space:nowrap}
 @media(max-width:760px){.corporate-quote-grid{grid-template-columns:1fr}.corporate-quote-action{align-items:stretch;flex-direction:column}.corporate-quote-action .btn{justify-content:center}}
 @media(max-width:600px){.corporate-quote-guide{padding-block:55px}.corporate-quote-grid article{padding:23px 21px}.corporate-quote-action{padding:24px 21px}}
+
+/* SEO-focused project/service guide */
+.works-seo-guide{background:#f4f6f1;padding-block:76px}
+.works-seo-guide-heading{max-width:780px;margin-bottom:26px}
+.works-seo-guide-heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#244635;line-height:1.5}
+.works-seo-guide-heading>p:last-child{font-size:14px;color:#67766c;line-height:1.95}
+.works-seo-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.works-seo-guide-grid>a{display:flex;flex-direction:column;align-items:flex-start;gap:15px;padding:26px 23px;border:1px solid #d7e2d8;background:#fff;color:#244635;text-decoration:none;transition:border-color .15s ease,box-shadow .15s ease}
+.works-seo-guide-grid>a:hover{border-color:#79aa87;box-shadow:0 10px 26px rgba(27,62,37,.08)}
+.works-seo-guide-grid strong{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:19px;line-height:1.6}
+.works-seo-guide-grid span{font-size:13px;color:#677a6e;line-height:1.9;flex:1}
+.works-seo-guide-grid em{font-style:normal;font-size:12px;color:#2e7048;font-weight:750;border-bottom:1px solid #89b49b;padding-bottom:4px}
+.works-seo-guide-note{font-size:12px;line-height:1.8;color:#718075;margin:16px 0 0}
+.works-seo-areas{margin-top:29px;border-top:1px solid #d6e0d5;padding-top:26px;display:flex;justify-content:space-between;align-items:flex-start;gap:25px}
+.works-seo-areas h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#294b39;font-size:21px;margin:0 0 7px}
+.works-seo-areas p{font-size:13px;line-height:1.8;color:#708076;margin:0}
+.works-seo-areas>div:last-child{display:flex;flex-direction:column;gap:12px}
+.works-seo-areas a{font-size:13px;font-weight:750;color:#285c40;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.works-seo-guide-grid{grid-template-columns:1fr}.works-seo-areas{flex-direction:column}.works-seo-guide-grid>a{gap:12px}}
+@media(max-width:600px){.works-seo-guide{padding-block:54px}.works-seo-guide-grid>a{padding:21px}}
